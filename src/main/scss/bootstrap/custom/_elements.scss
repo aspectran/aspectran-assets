@@ -4,11 +4,9 @@
 .aspectran-symbol {
   --aspectran-symbol-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 971 971'%3E%3Cpath d='M 381.5 12 L 184.2 616 L 19 616 L 30 652 L 172.4 652 L 122.4 805 L 207 881 L 282 652 L 487.3 652 L 592.6 958 L 695 920 L 602 652 L 941 652 L 952 616 L 589.6 616 Z M 382 346 L 474.9 616 L 293.6 616 Z'/%3E%3Ccircle cx='729' cy='310' r='70'/%3E%3C/svg%3E");
   display: inline-block;
-  width: 1em;
-  height: 1em;
-  vertical-align: -.125em;
-  color: #4B555A;
-  background-color: currentColor;
+  width: 24px;
+  height: 24px;
+  background-color: #4B555A;
   -webkit-mask-image: var(--aspectran-symbol-mask);
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-position: center;
@@ -17,6 +15,23 @@
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: contain;
+  vertical-align: middle;
+  &.symbol-md {
+    width: 48px;
+    height: 48px;
+  }
+  &.symbol-lg {
+    width: 96px;
+    height: 96px;
+  }
+  &.symbol-xl {
+    width: 192px;
+    height: 192px;
+  }
+  &.symbol-xxl {
+    width: 384px;
+    height: 384px;
+  }
 }
 
 // Table of Contents (Index)
