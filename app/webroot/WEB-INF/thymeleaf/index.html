@@ -3,7 +3,7 @@
       xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
       layout:decorate="~{templates/default(page=${page})}">
 <body>
-<div layout:fragment="content">
+<th:block layout:fragment="content">
     <style>
         .transition-hover {
             transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
@@ -72,7 +72,7 @@
     </div>
 
     <!-- UI Elements Showcase -->
-    <div class="bg-body-tertiary rounded-4 p-5 mb-5 shadow-sm border overflow-hidden">
+    <div class="bg-body-tertiary rounded-4 p-5 mb-3 shadow-sm border">
         <div class="row align-items-center">
             <div class="col-lg-6 mb-4 mb-lg-0 text-center position-relative">
                 <div class="undercon p-3">
@@ -114,6 +114,6 @@
             </div>
         </div>
     </div>
-</div>
+</th:block>
 </body>
 </html>

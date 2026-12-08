@@ -67,7 +67,7 @@
 </div>
 
 <!-- UI Elements Showcase -->
-<div class="bg-body-tertiary rounded-4 p-5 mb-5 shadow-sm border overflow-hidden">
+<div class="bg-body-tertiary rounded-4 p-5 mb-3 shadow-sm border">
     <div class="row align-items-center">
         <div class="col-lg-6 mb-4 mb-lg-0 text-center position-relative">
             <div class="undercon p-3">

@@ -55,7 +55,7 @@
         <maven.compiler.parameters>true</maven.compiler.parameters>
 
         <aspectran.version>9.8.4</aspectran.version>
-        <bootstrap.version>5.3.8</bootstrap.version>
+        <bootstrap.version>5.3.9</bootstrap.version>
         <foundation.version>6.9.0</foundation.version>
     </properties>
 
