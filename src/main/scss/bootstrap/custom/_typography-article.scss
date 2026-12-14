@@ -16,9 +16,7 @@ body.article article {
   }
   h2 {
     margin: 1.363em 0 .7em 0;
-    &:nth-child(0),
-    &:nth-child(1),
-    &:nth-child(2) {
+    &:nth-child(1 of :not(style):not(script):not(.toc-anchor)) {
       margin-top: .2em;
     }
     padding-bottom: .3em;
