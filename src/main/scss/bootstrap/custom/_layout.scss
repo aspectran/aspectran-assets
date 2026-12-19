@@ -471,7 +471,7 @@ body.fluid {
       padding: 1rem 0 1rem .5rem;
     }
     @include media-breakpoint-up(lg) {
-      padding: 1.5rem 0 1.5rem 1rem;
+      padding: 2.5rem 0 1.5rem 1rem;
     }
     h1, .headline {
       color: lighten($ci-9, 3%);
