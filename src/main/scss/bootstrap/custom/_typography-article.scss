@@ -67,7 +67,7 @@ body.article article {
     padding: .6rem;
     background-color: darken($bg-color, 2%);
     border: 1px solid darken($bg-color, 10%);
-    border-radius: $global-radius;
+    border-radius: $border-radius;
     pre {
       border: 0;
       margin-bottom: 0;
