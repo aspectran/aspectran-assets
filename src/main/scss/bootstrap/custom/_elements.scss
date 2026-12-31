@@ -45,18 +45,11 @@
   scrollbar-width: none;
   @include media-breakpoint-down(lg) {
     max-width: none;
-    padding-left: .5em;
-    padding-right: .5em;
     border-top: 2px solid lighten($ci-1, 20%);
     border-bottom: 2px solid lighten($ci-1, 20%);
-    border-radius: 12px;
   }
   @include media-breakpoint-up(lg) {
-    border-right: 2px solid lighten($ci-1, 20%);
-    border-radius: 12px;
     &.right {
-      border: 0;
-      border-left: 2px solid lighten($ci-1, 20%);
       ul {
         margin-left: .5em;
       }

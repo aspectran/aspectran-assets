@@ -8,6 +8,9 @@ $dark-anchor-color: #93d2f1;
 // Overrides for dark mode
 //-------------------------
 @include color-mode(dark) {
+  .container.page-content .page-sidebar {
+    border-color: $grey-13;
+  }
   body.plate {
     background-color: $grey-12;
     .page-content {
