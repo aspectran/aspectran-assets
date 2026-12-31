@@ -50,7 +50,7 @@ $dark-anchor-color: #93d2f1;
       border-color: $grey-12;
     }
     pre {
-      background-color: lighten($dark-bg-color, 2%);
+      background-color: lighten($grey-15, 4%);
       border: 1px solid lighten($dark-bg-color, 4%);
       code.language-apon {
         background-color: transparent;
