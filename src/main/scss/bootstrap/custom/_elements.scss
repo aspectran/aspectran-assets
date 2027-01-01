@@ -47,6 +47,7 @@
     max-width: none;
     border-top: 2px solid lighten($ci-1, 20%);
     border-bottom: 2px solid lighten($ci-1, 20%);
+    border-radius: 8px;
   }
   @include media-breakpoint-up(lg) {
     &.right {
